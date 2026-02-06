@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Pet Adoption</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+       /* Global Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f4ec; /* Soft, warm background */
+}
+
+/* Contact Section */
+/* Contact Section */
+.contact-section {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(to bottom, #ffebcd, #f5d3a3);
+    color: #5a3714;
+    border-bottom: 4px solid #a0633c;
+}
+
+.contact-section h2 {
+    font-size: 34px;
+    font-weight: bold;
+    color: #814d2b;
+    margin-bottom: 15px;
+}
+
+.contact-section p {
+    font-size: 18px;
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.6;
+    color: #653a20;
+}
+
+/* Decorative Quote */
+.contact-quote {
+    font-style: italic;
+    font-size: 20px;
+    color: #a0633c;
+    margin-top: 20px;
+    font-weight: bold;
+}
+ 
+
+/* Contact Container */
+.contact-container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Contact Heading */
+.contact-container h1 {
+    font-size: 30px;
+    color: #5a3714;
+    margin-bottom: 10px;
+}
+
+.contact-container p {
+    font-size: 18px;
+    color: #7a4f2a;
+}
+
+/* Contact Info Box */
+.contact-info {
+    background: #ffcc80;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 20px 0;
+    text-align: left;
+    font-size: 16px;
+}
+
+.contact-info p {
+    margin: 8px 0;
+    font-weight: bold;
+}
+
+.contact-info a {
+    text-decoration: none;
+    color: #814d2b;
+    font-weight: bold;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+/* Contact Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+label {
+    font-weight: bold;
+    text-align: left;
+    display: block;
+    color: #5a3714;
+    font-size: 16px;
+}
+
+input, textarea {
+    width: 90%;
+    padding: 12px;
+    border: 2px solid #d3a87c;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+input:focus, textarea:focus {
+    border-color: #a0633c;
+    outline: none;
+}
+
+/* Submit Button */
+button {
+    background: #ff9800;
+    color: white;
+    padding: 12px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+}
+
+button:hover {
+    background: #e68900;
+}
+
+footer {
+    background-color: #583c19;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    font-size: 16px;
+}
+
+footer a {
+    color: orange;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 767px) {
+    .contact-container {
+        width: 90%;
+        padding: 15px;
+    }
+
+    .contact-section p {
+        font-size: 16px;
+    }
+
+    .contact-container h1 {
+        font-size: 28px;
+    }
+
+    form input, form textarea {
+        font-size: 14px;
+    }
+
+    button {
+        font-size: 16px;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <header>
+        <h5><span class="logo-highlight">P</span>aws<span class="logo-highlight">W</span>orld</h5>        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pets.html">Pets</a></li>
+                <li><a href="adopt.html">Adopt a Pet</a></li>
+                <li><a href="rescue.html">Rescue</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <<section class="contact-section">
+        <h2>🐾 Get in Touch with Us</h2>
+        <p>Looking to adopt a pet or have any queries? We are here to help!  
+           Our team is committed to finding loving homes for adorable pets.  
+           Reach out and take the first step in finding your furry friend. 🐶🐱
+        </p>
+    
+        <p class="contact-quote">"Saving one pet won’t change the world, but for that one pet, the world will change forever!"</p>
+    </section>
+    
+    <div class="contact-container">
+        <h1>🐾 Contact Us</h1>
+        <p>Have questions or want to get involved? Reach out to us!</p>
+    
+        <div class="contact-info">
+            <p><strong>📍 Address:</strong> R. Nagar, Pune, 410505</p>
+            <p><strong>📞 Phone:</strong> <a href="tel:+917499074094">+91 74990 74094</a></p>
+            <p><strong>📧 Email:</strong> <a href="mailto:pawsworld@gmail.com">pawsworld@gmail.com</a></p>
+            <p><strong>🌐 Website:</strong> <a href="https://PawsWorld.com" target="_blank">www.PawsWorld.com</a></p>
+        </div>
+    
+        <form action="#" method="POST">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+    
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+    
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+    
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+    
+    <footer>
+        <p>&copy; 2025 Easy Pets | All Rights Reserved</p>
+        <p>Follow us on:
+            <a href="#">Facebook</a> | 
+            <a href="#">Instagram</a> | 
+            <a href="#">Twitter</a>
+        </p>
+    </footer>
+</body>
+</html>

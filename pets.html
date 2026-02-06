@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Available Pets - Easy Pets</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: beige;
+        }
+        .pets {
+            text-align: center;
+            padding: 30px;
+        }
+        .pets h2 {
+            color: #333;
+            font-size: 28px;
+            text-decoration: underline;
+        }
+        .pet-category {
+            margin-top: 40px;
+        }
+        .petlist {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+        .pet-card {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            width: 280px;
+            transition: transform 0.3s;
+        }
+        .pet-card:hover {
+            transform: scale(1.05);
+        }
+        .pet-card img {
+            width: 100%;
+            height: 180px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+        .adopt-btn {
+            background-color: #ff6600;
+            color: white;
+            border: none;
+            padding: 12px 15px;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 16px;
+            margin-top: 15px;
+            transition: background 0.3s;
+        }
+        .adopt-btn:hover {
+            background-color: #cc5200;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h5><span class="logo-highlight">P</span>aws<span class="logo-highlight">W</span>orld</h5>        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pets.html" class="active">Pets</a></li>
+                <li><a href="adopt.html">Adopt a Pet</a></li>
+                <li><a href="rescue.html">Rescue</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="pets">
+        <h2>Available Pets for Adoption</h2>
+        
+        <div class="pet-category">
+            <h3>Cats</h3>
+            <div class="petlist">
+                <div class="pet-card">
+                    <img src="img/Siamese.jpeg" alt="Siamese Cat">
+                    <h3>Siamese Cat</h3>
+                    <p><b>Breed:</b> Siamese</p>
+                    <ul>
+                        <li><b>Age:</b> 4 months</li>
+                        <li><b>Origin:</b> Thailand</li>
+                        <li><b>CFA Standard:</b> Yes</li>
+                    </ul>                    <a href="form.html"><button class="adopt-btn">Adopt Now</button></a>
+                </div>
+                <div class="pet-card">
+                    <img src="img/british.jpg" alt="British Shorthair Cat">
+                    <h3>British Shorthair Cat</h3>
+                    <p><b>Breed:</b> British Shorthair Cat</p>
+                    <ul>
+                        <li><b>Age:</b> 6 months</li>
+                        <li><b>Origin:</b> Great Britain</li>
+                        <li><b>CFA Standard:</b> Yes</li>
+                    </ul>                    <a href="form.html"><button class="adopt-btn">Adopt Now</button></a>
+                </div>
+                <div class="pet-card">
+                    <img src="img/Persian.jpg" alt="Persian Cat">
+                    <h3>Persian Cat</h3>
+                    <p><b>Breed:</b> Persian</p>
+                    <ul>
+                        <li><b>Age:</b> 3 months</li>
+                        <li><b>Origin:</b> Iran</li>
+                        <li><b>CFA Standard:</b> Yes</li>
+                    </ul>
+                    <a href="form.html"><button class="adopt-btn">Adopt Now</button></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="pet-category">
+            <h3>Dogs</h3>
+            <div class="petlist">
+                <div class="pet-card">
+                    <img src="img/German Shepherd.png" alt="German Shepherd">
+                    <h3>German Shepherd</h3>
+                    <p><b>Breed:</b> German Shepherd</p>
+                    <ul>
+                        <li><b>Age:</b> 8 months</li>
+                        <li><b>Origin:</b> Germany</li>
+                        <li><b>Life expectancy:</b> 9 – 13 years</li>
+                    </ul>
+                    <a href="form.html"><button class="adopt-btn">Adopt Now</button></a>
+                </div>
+                <div class="pet-card">
+                    <img src="img/bulldog.jpg" alt="Bulldog">
+                    <h3>Bulldog</h3>
+                    <p><b>Breed:</b> Bulldog</p>
+                    <ul>
+                        <li><b>Age:</b> 10 months</li>
+                        <li><b>Origin:</b> United Kingdom, England</li>
+                        <li><b>Life expectancy:</b> 8 – 10 years</li>
+                    </ul>
+                    <a href="form.html"><button class="adopt-btn">Adopt Now</button></a>
+                </div>
+                <div class="pet-card">
+                    <img src="img/goldenre.webp" alt="Golden Retriever">
+                    <h3>Golden Retriever</h3>
+                    <p><b>Breed:</b> Golden Retriever</p>
+                    <ul>
+                        <li><b>Age:</b> 4 months</li>
+                        <li><b>Origin:</b> United Kingdom, Scotland</li>
+                        <li><b>Life expectancy:</b> 10 – 12 years</li>
+                    </ul>
+                    <a href="form.html"><button class="adopt-btn">Adopt Now</button></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="pet-category">
+            <h3>Birds</h3>
+            <div class="petlist">
+                <div class="pet-card">
+                    <img src="img/macaw.jpg" alt="Macaw">
+                    <h3>Macaw</h3>
+                    <p><b>Breed:</b> Macaw</p>
+                    <ul>
+                        <li><b>Age:</b> 4 years</li>
+                        <li><b>Lifespan:</b> 50 years</li>
+                    </ul>
+                    <a href="form.html"><button class="adopt-btn">Adopt Now</button></a>
+                </div>
+                <div class="pet-card">
+                    <img src="img/Parrotlet.jpg" alt="Parrotlet">
+                    <h3>Parrotlet</h3>
+                    <p><b>Breed:</b> Parrotlet</p>
+                    <ul>
+                        <li><b>Age:</b> 4 years</li>
+                        <li><b>Lifespan:</b> 50 years</li>
+                    </ul>
+                    <a href="form.html"><button class="adopt-btn">Adopt Now</button></a>
+                </div>
+                <div class="pet-card">
+                    <img src="img/Peach-Faced-Lovebirds.jpg" alt="Peach-faced Lovebird">
+                    <h3>Peach-faced Lovebird</h3>
+                    <p><b>Breed:</b> Peach-faced Lovebird</p>
+                    <ul>
+                        <li><b>Age:</b> 4 years</li>
+                        <li><b>Lifespan:</b> 15 – 20 years</li>
+                    </ul>
+                    <a href="form.html"><button class="adopt-btn">Adopt Now</button></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="pet-category">
+            <h3>Rabbits</h3>
+            <div class="petlist">
+                <div class="pet-card">
+                    <img src="img/Holland Lop.jpg" alt="Holland Lop Cat">
+                    <h3>Holland Lop Cat</h3>
+                    <p><b>Breed:</b> Holland Lop</p>
+                    <ul>
+                        <li><b>Age:</b> 4 months</li>
+                        <li><b>Origin:</b> Netherlands</li>
+                    </ul>
+                    <a href="form.html"><button class="adopt-btn">Adopt Now</button></a>
+                </div>
+                <div class="pet-card">
+                    <img src="img/Angora rabbit.jpg" alt="Angora rabbit">
+                    <h3>Angora rabbit</h3>
+                    <p><b>Breed:</b> Angora rabbit</p>
+                    <ul>
+                        <li><b>Age:</b> 5 months</li>
+                        <li><b>Origin:</b> Ankara</li>
+                    </ul>
+                    <a href="form.html"><button class="adopt-btn">Adopt Now</button></a>
+                </div>
+                <div class="pet-card">
+                    <img src="img/netherland-dwarf-rabbit.jpg" alt="Netherland Dwarf rabbit">
+                    <h3>Netherland Dwarf rabbit</h3>
+                    <p><b>Breed:</b> Netherland Dwarf rabbit</p>
+                    <ul>
+                        <li><b>Age:</b> 5 months</li>
+                        <li><b>Origin:</b> Netherland</li>
+                    </ul>
+                    <a href="form.html"><button class="adopt-btn">Adopt Now</button></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2025 Easy Pets | All Rights Reserved</p>
+        <p>Follow us on: <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">Twitter</a></p>
+    </footer>
+</body>
+</html>
